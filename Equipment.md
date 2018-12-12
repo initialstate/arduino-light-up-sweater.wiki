@@ -8,4 +8,4 @@ We are going to use Adafruit Flora wearables to create a holiday sweater. You’
 * Battery Pack (https://www.adafruit.com/product/727)
 * Conductive Thread (https://www.adafruit.com/product/641)
 
-[<< Introduction](Home) - [Part 1: Layout and Stitching >>](Part-1:-Layout-and-Stitching)
+[<< Introduction](Home) - [Part 1. Layout and Stitching >>](Part-1.-Layout-and-Stitching)
