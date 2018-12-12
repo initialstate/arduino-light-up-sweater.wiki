@@ -10,6 +10,6 @@ When ending a stitch line, a tight knot will ensure the stitch doesn’t come lo
 Make sure the loops on the pins are tight. This will help ensure that if your circuit isn’t working, we know it’s not the connections that are the problem. You can loop through the pins 2-3 times to make sure there will always be a good connection.
 
 **Tips/Tricks**
-Make sure you’re item of clothing isn’t powered on when you take it on and off. This is the easiest way to have threads touch and cause a short. Don’t turn on your battery pack until the item of clothing is comfortably on.
+Make sure your item of clothing isn’t powered on when you take it on and off. This is the easiest way to have threads touch and cause a short. Don’t turn on your battery pack until the item of clothing is comfortably on.
 
 [<< Layout](Layout) - [Stitching the Components >>](Stitching-the-Components)
