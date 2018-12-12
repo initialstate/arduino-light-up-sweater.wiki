@@ -4,4 +4,6 @@ First thing we will test is if the accelerometer is working properly. Go to File
 
 <img width="681" alt="acceltes" src="https://user-images.githubusercontent.com/43038812/49882604-93e76e00-fdf6-11e8-9820-646aef7298f2.png">
 
+The second thing we will test is if the NeoPixels are working. Go to File, Examples, Adafruit NeoPixels, strandtest. Before we run this script, change the Pin to 9 and number of pixels to 6 (or whatever you are using for your project). Upload to your board and if the pixels all light up you’re ready for the final script!
+
 [<< Part 2. Code](Part-2.-Code) - [Final Script >>](Final-Script)
