@@ -8,3 +8,5 @@ In this tutorial you will:
 * Learn to use Wearables
 * Code your Flora main board, accelerometer, and NeoPixels to light up using Arduino
 
+[<< Introduction](home) - [Part 2: A Wii Balance Board Scale >>](Part-2.-Wii-Balance-Board-Scale)
+
